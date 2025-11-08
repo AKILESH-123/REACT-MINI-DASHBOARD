@@ -1,0 +1,154 @@
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  height: 100%;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.light {
+  background: #f9fafb;
+  color: #111;
+}
+
+body.dark {
+  background: #1a202c;
+  color: #e2e8f0;
+}
+
+/* Login Page */
+.login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(to bottom right, #667eea, #764ba2);
+}
+
+.login-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 300px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.login-card button {
+  background-color: #667eea;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.login-card button:hover {
+  background-color: #5563d6;
+}
+
+/* Dashboard Layout */
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.navbar {
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar.light {
+  background: #4c51bf;
+  color: white;
+}
+
+.navbar.dark {
+  background: #2d3748;
+  color: #f7fafc;
+}
+
+.nav-right button {
+  margin-left: 10px;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.logout-btn {
+  background: #e53e3e;
+  color: white;
+}
+
+.logout-btn:hover {
+  background: #c53030;
+}
+
+.dashboard-body {
+  display: flex;
+  flex: 1;
+}
+
+.sidebar {
+  width: 200px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar.light {
+  background: #f7fafc;
+}
+
+.sidebar.dark {
+  background: #2d3748;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: inherit;
+  margin-bottom: 12px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.sidebar a.active {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Responsive Sidebar */
+@media (max-width: 768px) {
+  .dashboard-body {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    flex-direction: row;
+    justify-content: space-around;
+    border-top: 1px solid #ccc;
+  }
+
+  .dashboard-content {
+    padding: 15px;
+  }
+}
